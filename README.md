@@ -1,57 +1,66 @@
-# Hoshi Ori Yume Mirai Perfect Edition English Translation
+# **Hoshi Ori Yume Mirai Perfect Edition English Translation**
 
-**If you prefer, download from mediafire here: https://www.mediafire.com/file/dk1i7zzdg3oqsz7/HoshiOriPE_English.rar/file**
-
+**If you prefer, download from MediaFire [here](https://www.mediafire.com/file/dk1i7zzdg3oqsz7/HoshiOriPE_English.rar/file)**
 
 ![image](https://user-images.githubusercontent.com/77695583/146648721-6eb3fae7-e716-4c77-8125-23356dd6f553.png)
 
-Just replace your Scene.pck in the install folder(You just need download Scene.pck). If you want play with some images translated, download G00 folder.
- 
- New contents translated by PyroCyan and old content ported by Gopicolo and Rin Chan.
- 
-**Note 1:** This patch use old scripts from Tsurezure.
+## **Installation:**
 
-**Staff:** 
->PyroChan: Translator
->
->Rin-chan: Tester/Programmer
->
->Gopicolo: Tester
->
->Bendel: Image Editor
+Replace your `Scene.pck` in the install folder with the one provided.
+`Scene.pck` is the only file required.
+If you want play with some images translated, download the `G00` folder.
 
+* New contents translated by PyroCyan and old content ported by Gopicolo and Rin Chan.
 
-**Special thanks:**
->billy121: (for fixing popup bug)
+### **Notes:**
+
+ 1. This patch uses old scripts from Tsurezure Scans.
+ 2. If you have issues with text wrapping such as words being cut off at the end of the textbox and overflowing onto the next line, download `SiglusEngine.exe` & `Gameexe.dat` as well.
+
+### **Staff:**
+
+> PyroChan: Translator
 >
->ZZ: (for fixing cg sora and line bug)
+> Rin-chan: Tester/Programmer
 >
->NameNotImportant: (for fixing name bug)
+> Gopicolo: Tester
 >
->zarklat: thanks for reporting over a thousand lines 
+> Bendel:   Image Editor
 
 
-**Translation:**
+### **Special thanks:**
+
+> billy121: (For fixing popup bug)
+>
+> ZZ: (For fixing cg sora and line bug)
+>
+> NameNotImportant: (For fixing name bug)
+>
+> zarklat: Thanks for reporting over a thousand lines
+
+
+### **Translation:**
+
 > Sora: 100%
-> 
+>
 > Marika: 100%
-> 
+>
 > Natsuki: 100%
-> 
+>
 > Misa: 100%
-> 
+>
 > Touko: 100%
->  
+>
 > Rikka: 100%
 
-**Changelog**:
+### **Changelog**:
 
--   09/03/2022 - First full release .
- 
+-   09/03/2022 - First full release.
+
 -   22/10/2022 - New fix patch (+1000 lines fixed).
 
 
-Any issues, report in this discord server https://discord.com/invite/ATTxJYuTvm
+If you find any issues, report in our [discord server](https://discord.com/invite/ATTxJYuTvm).
 
- Now, each reported bug will be fix immediately, so check the github repository: 
- https://github.com/hanabiworks/Hoshi-Ori-Yume-Mirai-Perfect-Edition-English-Translation
+Now, each reported bug will be fixed immediately, so check the github repository
+[Hoshi-Ori-Yume-Mirai-Perfect-Edition-English-Translation](https://github.com/hanabiworks/Hoshi-Ori-Yume-Mirai-Perfect-Edition-English-Translation).
